@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VF-1 Valkyrie – Macross Mini Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="score">SCORE: 0</div>
+    <div id="mode">MODE: FIGHTER</div>
+    <div id="lives">LIVES: 3</div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="startScreen">
+    <h1>VF-1 VALKYRIE</h1>
+    <p class="subtitle">Macross Variable Fighter Mini Game</p>
+    <p>Arrow keys / WASD – Move</p>
+    <p>Space – Fire</p>
+    <p>1 / 2 / 3 – Transform (Fighter / GERWALK / Battroid)</p>
+    <button id="startBtn">ENGAGE</button>
+  </div>
+
+  <div id="gameOverScreen" class="hidden">
+    <h1>MISSION FAILED</h1>
+    <p id="finalScore">Score: 0</p>
+    <button id="restartBtn">RETRY</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
