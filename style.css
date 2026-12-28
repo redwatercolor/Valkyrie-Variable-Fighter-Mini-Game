@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050510;
+  overflow: hidden;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #e0f0ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#gameCanvas {
+  background: linear-gradient(#0a0a2a, #000010);
+  display: block;
+  box-shadow: 0 0 40px rgba(0, 150, 255, 0.3);
+}
+
+#ui {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px #00aaff;
+  pointer-events: none;
+  z-index: 10;
+}
+
+#startScreen, #gameOverScreen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(5, 5, 20, 0.92);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+  text-align: center;
+}
+
+#startScreen h1, #gameOverScreen h1 {
+  font-size: 3.2rem;
+  letter-spacing: 6px;
+  color: #00ccff;
+  text-shadow: 0 0 20px #0088ff;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #88aacc;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+#startScreen p {
+  margin: 6px 0;
+  color: #a0c0e0;
+}
+
+button {
+  margin-top: 40px;
+  padding: 14px 48px;
+  font-size: 1.2rem;
+  letter-spacing: 3px;
+  background: transparent;
+  border: 2px solid #00aaff;
+  color: #00ccff;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: #00aaff;
+  color: #000;
+  box-shadow: 0 0 25px #00aaff;
+}
+
+.hidden {
+  display: none !important;
+}
